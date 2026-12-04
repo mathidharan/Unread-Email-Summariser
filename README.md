@@ -3,3 +3,9 @@ An n8n workflow that finds up to five unread Gmail messages when manually trigge
 It uses an OpenAI model to create a one-line summary of no more than 20 words per email.
 The workflow combines the summaries into a single message.
 It emails the combined summaries; configure Gmail and OpenAI credentials in n8n before running.
+
+## Output
+
+Example email containing the five generated summaries:
+
+![Example summary email](assets/output-example.png)
